@@ -1,0 +1,10 @@
+C:\Users\bocsk\Desktop\UMF INFO\2EV INFO\Medii si instrumente de programare\lab C#\2025.10.09\labor3 framework\Labor3\Labor3\bin\Debug\Labor3.exe.config
+C:\Users\bocsk\Desktop\UMF INFO\2EV INFO\Medii si instrumente de programare\lab C#\2025.10.09\labor3 framework\Labor3\Labor3\bin\Debug\Labor3.exe
+C:\Users\bocsk\Desktop\UMF INFO\2EV INFO\Medii si instrumente de programare\lab C#\2025.10.09\labor3 framework\Labor3\Labor3\bin\Debug\Labor3.pdb
+C:\Users\bocsk\Desktop\UMF INFO\2EV INFO\Medii si instrumente de programare\lab C#\2025.10.09\labor3 framework\Labor3\Labor3\obj\Debug\Labor3.csproj.AssemblyReference.cache
+C:\Users\bocsk\Desktop\UMF INFO\2EV INFO\Medii si instrumente de programare\lab C#\2025.10.09\labor3 framework\Labor3\Labor3\obj\Debug\Labor3.Form1.resources
+C:\Users\bocsk\Desktop\UMF INFO\2EV INFO\Medii si instrumente de programare\lab C#\2025.10.09\labor3 framework\Labor3\Labor3\obj\Debug\Labor3.Properties.Resources.resources
+C:\Users\bocsk\Desktop\UMF INFO\2EV INFO\Medii si instrumente de programare\lab C#\2025.10.09\labor3 framework\Labor3\Labor3\obj\Debug\Labor3.csproj.GenerateResource.cache
+C:\Users\bocsk\Desktop\UMF INFO\2EV INFO\Medii si instrumente de programare\lab C#\2025.10.09\labor3 framework\Labor3\Labor3\obj\Debug\Labor3.csproj.CoreCompileInputs.cache
+C:\Users\bocsk\Desktop\UMF INFO\2EV INFO\Medii si instrumente de programare\lab C#\2025.10.09\labor3 framework\Labor3\Labor3\obj\Debug\Labor3.exe
+C:\Users\bocsk\Desktop\UMF INFO\2EV INFO\Medii si instrumente de programare\lab C#\2025.10.09\labor3 framework\Labor3\Labor3\obj\Debug\Labor3.pdb
